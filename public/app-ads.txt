@@ -1,0 +1,14 @@
+# ==============================================================================
+# INDEGG Mobile Application (Android) - app-ads.txt
+# Platform: INDEGG – India's Poultry App & Wholesale Marketplace
+# Owned & Operated by: Sulaai Innovations (https://www.sulaaiinnovations.com/)
+# Contact & Support: admin.indegg@gmail.com
+# Official Web Portal: https://indegg.com
+# 
+# Compliant with IAB Tech Lab app-ads.txt specification for Google AdMob
+# Structure: <Ad Network Domain>, <Publisher Account ID>, <Relationship>, <Certification Authority ID>
+# ==============================================================================
+
+# Google AdMob (Authorized Direct Seller)
+# Replace pub-0000000000000000 with your verified Google AdMob Publisher ID:
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

@@ -1,0 +1,13 @@
+# ==============================================================================
+# INDEGG Companion Web Platform - ads.txt
+# Platform: INDEGG (https://indegg.com)
+# Owned & Operated by: Sulaai Innovations (https://www.sulaaiinnovations.com/)
+# Contact & Support: admin.indegg@gmail.com
+# 
+# Compliant with IAB Tech Lab ads.txt specification for Google AdSense
+# Structure: <Ad Network Domain>, <Publisher Account ID>, <Relationship>, <Certification Authority ID>
+# ==============================================================================
+
+# Google AdSense (Authorized Direct Seller)
+# Replace pub-0000000000000000 with your verified Google AdSense Publisher ID:
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
